@@ -1,9 +1,5 @@
 <h1 align="center">Hi 👋, I'm Pritesh Date</h1>
-<h3 align="center">IT Engineering Student & Backend/Full-Stack Developer | FinTech & Data</h3>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=priteshdate&label=Profile%20views&color=0e75b6&style=flat" alt="priteshdate" />
-</p>
+<h3 align="center">IT Engineering Student & Backend/Full-Stack Developer | Interested in FinTech & Data</h3>
 
 I'm a B.E. Information Technology student at Thadomal Shahani Engineering College (TSEC), Mumbai (9.26 CGPA) and former Wealth Management Intern at **Motilal Oswal Financial Services**. I enjoy building database-driven backend systems, full-stack web applications, and financial tools, with a strong interest in **Investment Planning and Portfolio Management**.
 
@@ -43,19 +39,8 @@ I'm a B.E. Information Technology student at Thadomal Shahani Engineering Colleg
   <a href="https://www.leetcode.com/priteshdate" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="priteshdate" height="30" width="40" /></a>
 </p>
 
-<h3 align="left">GitHub Trophies & Stats:</h3>
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://vercel.app" alt="priteshdate" /></a>
-</p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=priteshdate&show_icons=true&locale=en&layout=compact" alt="priteshdate" /></p>
 
-<p>
-  <img align="left" src="https://vercel.app" alt="priteshdate" />
-</p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=priteshdate&show_icons=true&locale=en" alt="priteshdate" /></p>
 
-<p>
-  &nbsp;<img align="center" src="https://vercel.app" alt="priteshdate" />
-</p>
-
-<p>
-  <img align="center" src="https://herokuapp.com" alt="priteshdate" />
-</p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=priteshdate&" alt="priteshdate" /></p>
