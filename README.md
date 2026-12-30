@@ -4,7 +4,7 @@
 I'm a B.E. Information Technology student at Thadomal Shahani Engineering College (TSEC), Mumbai (9.26 CGPA) and former Wealth Management Intern at **Motilal Oswal Financial Services**. I enjoy building database-driven backend systems, full-stack web applications, and financial tools, with a strong interest in **Investment Planning and Portfolio Management**.
 
 - 💼 Former **Wealth Management Intern** at **Motilal Oswal Financial Services**, working with MS SQL Server for CBOS operations and client reporting
-- 🚀 Built practical projects including **[Code_Dependency_Analyser](https://github.com)** (Java, React), **[Loan Approval System](https://github.com)** (FastAPI, SQL Server), **[Quizdom](https://github.com)** (Java, React, MySQL), etc.
+- 🚀 Built practical projects including **[Code_Dependency_Analyser](https://github.com/priteshdate/code-dependency-analyser)** (Java, React), **[Loan Approval System](https://github.com/priteshdate/Loan_Request_and_approval)** (FastAPI, SQL Server), **[Portfolio Performance and Risk Analyser](https://github.com/priteshdate/Portfolio-Performance-and-Risk-Analyzer)** (Java, React, MySQL), etc.
 - 💻 Solved **150+ problems on LeetCode**, sharpening my Data Structures & Algorithms skills
 - 🌟 **Technical Team Member** at **Google Developers Group (GDG) On Campus** and former **Google Student Ambassador**
 
@@ -31,7 +31,7 @@ I'm a B.E. Information Technology student at Thadomal Shahani Engineering Colleg
 - 📜 Certifications: **Python for Data Science (IBM)**
 - 📫 Reach out to me at **datepritesh28@gmail.com**
 - 📄 Check out my **[Resume](https://github.com)**
-- 🔗 Explore my full list of **[Projects](https://github.com)**
+- 🔗 Explore my full list of **[Projects](https://github.com/priteshdate?tab=repositories)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
