@@ -39,8 +39,3 @@ I'm a B.E. Information Technology student at Thadomal Shahani Engineering Colleg
   <a href="https://www.leetcode.com/priteshdate" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="priteshdate" height="30" width="40" /></a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=priteshdate&show_icons=true&locale=en&layout=compact" alt="priteshdate" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=priteshdate&show_icons=true&locale=en" alt="priteshdate" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=priteshdate&" alt="priteshdate" /></p>
